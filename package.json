@@ -1,0 +1,19 @@
+{
+  "name": "todo-monorepo-root",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "format": "prettier --write .",
+    "check-types": "pnpm -r run type-check",
+    "validate": "pnpm run lint && pnpm run check-types && pnpm run build",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "husky": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
